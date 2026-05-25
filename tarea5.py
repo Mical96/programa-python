@@ -31,9 +31,9 @@ def obtener_codigo_unico():
 
 def obtener_stock_minimo(codigo):
     if codigo in range(1,6):
-        return 5
-    else:
         return 7
+    else:
+        return 5
 
 def validar_nueva_adicion():
     if len(productos) >= numero_minimo_productos:
@@ -41,6 +41,7 @@ def validar_nueva_adicion():
         if respuesta.lower() != 's':
             return False
     return True
+    
 seguir_ingresando = True
 while seguir_ingresando:
     print(f"Ingrese los datos para el producto {len(productos)+1}:")
